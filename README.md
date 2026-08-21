@@ -1,7 +1,7 @@
 # ✦ GRIT DOTFILES ✦
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/yigitdogu/grit-dotfiles/main/github.svg" width="120" alt="Grit Logo I haven't even found a logo yet, lol. ദ്ദIി(˵ •̀ ᴗ - ˵ ) ✧" />
+  <img src="https://raw.githubusercontent.com/yigitdogu/grit-dotfiles/main/github.svg" width="120" alt="I haven't even found a logo yet, lol. ദ്ദIി(˵ •̀ ᴗ - ˵ ) ✧" />
 </p>
 
 <h3 align="center">
