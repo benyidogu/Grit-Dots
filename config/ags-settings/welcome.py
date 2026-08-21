@@ -347,7 +347,8 @@ class WelcomeWindow(Gtk.ApplicationWindow):
         t_dict = TEXTS.get(self.lang, TEXTS["en"])
         return t_dict.get(key, TEXTS["en"].get(key, key))
 
-    def _setup_css(self):
+    @staticmethod
+    def _setup_css():
         css_data = """
         window {
             background-color: #121413;
