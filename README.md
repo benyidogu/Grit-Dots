@@ -1,7 +1,7 @@
 # ✦ GRIT DOTFILES ✦
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/yigitdogu/grit-dotfiles/main/github.svg" width="120" alt="Grit Logo" />
+  <img src="https://raw.githubusercontent.com/yigitdogu/grit-dotfiles/main/github.svg" width="120" alt="I haven't found the logo yet lol ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧" />
 </p>
 
 <h3 align="center">
@@ -29,8 +29,10 @@
 > - Features, UI widgets, and settings are evolving rapidly.
 > - You might encounter minor bugs or edge cases. 
 > - Contributions, feedback, and issue reports are greatly appreciated!
-
+> - !!! Turkish is currently 100% supported, while other languages ​​are 50% supported !!!
+> - You can visit this link to share your thoughts, suggestions, and bug reports regarding Grit Dotfiles <3 https://forms.gle/C7HUWC8YKyHsf54X9
 ---
+
 
 ## 🌟 Overview
 
@@ -72,6 +74,11 @@ Created with ❤️ by **Yiğit Doğu**.
 - 🛡️ **Interactive Welcome Screen (`welcome.py`):** Guided tour and shortcut showcase on first launch.
 
 ---
+Grit Dotfiles (Beta) view
+<img width="1920" height="1080" alt="resim" src="https://github.com/user-attachments/assets/8d664c26-2ddd-4469-ba27-14b26e309dee" />
+<img width="1917" height="1080" alt="resim" src="https://github.com/user-attachments/assets/b33690dc-6c9e-4bf6-80ee-a44376950139" />
+<img width="1920" height="1080" alt="resim" src="https://github.com/user-attachments/assets/6ae5d4c1-19cc-424d-84fc-b52b939ac6c6" />
+<img width="1920" height="1080" alt="resim" src="https://github.com/user-attachments/assets/465df91d-7976-43a0-8796-1a5b37980549" />
 
 ## ⌨️ Essential Keyboard Shortcuts
 
