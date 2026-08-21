@@ -520,7 +520,8 @@ class SettingsWindow(Gtk.ApplicationWindow):
         self.page_box.append(card)
         return card
 
-    def _setting_row(self, card, title, hint, widget, is_last=False):
+    @staticmethod
+    def _setting_row(card, title, hint, widget, is_last=False):
         row = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=16)
         row.add_css_class("settings-row")
         if is_last:
@@ -547,7 +548,8 @@ class SettingsWindow(Gtk.ApplicationWindow):
         row.append(widget)
         card.append(row)
 
-    def _slider(self, min_val, max_val, cur_val, unit, on_change, fmt=None):
+    @staticmethod
+    def _slider(min_val, max_val, cur_val, unit, on_change, fmt=None):
         box = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=10)
         scale = Gtk.Scale.new_with_range(Gtk.Orientation.HORIZONTAL, min_val, max_val, 1)
         scale.set_value(cur_val)
