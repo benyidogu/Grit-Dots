@@ -1,0 +1,99 @@
+* {
+    font-family: "JetBrainsMono Nerd Font", "Noto Sans", sans-serif;
+    font-weight: bold;
+}
+
+window {
+    background-color: #10161a;
+    background: #10161a;
+    color: #eef4ee;
+    border: 2px solid #79d8bb;
+    border-radius: 18px;
+    padding: 12px;
+}
+
+#input {
+    background-color: #182126;
+    border: 1px solid #3a514d;
+    border-radius: 10px;
+    padding: 10px 14px;
+    margin-bottom: 10px;
+    color: #eef4ee;
+}
+
+#inner-box,
+#outer-box,
+#scroll {
+    background: transparent;
+    background-color: transparent;
+}
+
+#entry {
+    border-radius: 10px;
+    padding: 10px 14px;
+    margin: 3px;
+    background: transparent;
+    color: #eef4ee;
+}
+
+#entry:selected {
+    background-color: #23483f;
+    border-radius: 10px;
+}
+
+#entry:hover {
+    background-color: #182e2b;
+    border-radius: 10px;
+}
+
+#text {
+    color: #eef4ee;
+    margin: auto 0px;
+}
+
+#img {
+    margin-right: 10px;
+    background: transparent;
+}
+
+/* Fix Firefox / Actions dropdown & expander white theme */
+#expander {
+    background: transparent;
+    color: #79d8bb;
+    border: none;
+    padding: 4px;
+}
+
+#expander:hover {
+    background-color: #182e2b;
+    border-radius: 6px;
+}
+
+#actions {
+    background-color: #141c22;
+    border: 1px solid #23483f;
+    border-radius: 12px;
+    margin: 6px 0px 6px 20px;
+    padding: 6px;
+}
+
+#action {
+    background: transparent;
+    color: #eef4ee;
+    padding: 8px 12px;
+    border-radius: 8px;
+    margin: 2px 0px;
+}
+
+#action:selected {
+    background-color: #23483f;
+    color: #79d8bb;
+}
+
+#action:hover {
+    background-color: #182e2b;
+}
+
+#unmatched {
+    color: #88929b;
+}

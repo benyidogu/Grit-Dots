@@ -1,7 +1,7 @@
 # ✦ GRIT DOTFILES ✦
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/yigitdogu/grit-dotfiles/main/github.svg" width="120" alt="I haven't even found a logo yet, lol. ദ്ദIി(˵ •̀ ᴗ - ˵ ) ✧" />
+  <img src="https://raw.githubusercontent.com/yigitdogu/grit-dotfiles/main/github.svg" width="120" alt="Grit Logo" />
 </p>
 
 <h3 align="center">
@@ -29,7 +29,8 @@
 > - Features, UI widgets, and settings are evolving rapidly.
 > - You might encounter minor bugs or edge cases. 
 > - Contributions, feedback, and issue reports are greatly appreciated!
-> - You can report issues and things you would like to see regarding Grit here. (https://forms.gle/LzNobtKUXpaRxPzS7)
+
+---
 
 ## 🌟 Overview
 

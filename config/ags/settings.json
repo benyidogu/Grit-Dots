@@ -1,0 +1,41 @@
+{
+  "theme": {
+    "id": "aurora",
+    "name": "Aurora",
+    "bg": "#10161a",
+    "fg": "#eef4ee",
+    "muted": "#8fa39a",
+    "accent": "#c6a0f6",
+    "hover": "#232b31"
+  },
+  "opacity": 1,
+  "accent": "",
+  "height": 36,
+  "layout": "top",
+  "smooth": true,
+  "autohide": false,
+  "language": "tr",
+  "wallpaper": "",
+  "logo": "arch",
+  "city": "Niğde",
+  "dock": false,
+  "dockAutohide": false,
+  "dockPinned": true,
+  "dockHeight": 54,
+  "dockIconSize": 36,
+  "pinnedApps": [
+    "firefox",
+    "org.kde.dolphin",
+    "kitty",
+    "code",
+    "wofi"
+  ],
+  "modules": {
+    "workspaces": true,
+    "music": true,
+    "clock": true,
+    "system": true,
+    "screenshot": true,
+    "settings": true
+  }
+}

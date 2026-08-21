@@ -1,0 +1,8 @@
+require("config.env")
+require("config.monitors")
+require("config.variables")
+require("config.animations")
+require("config.input")
+require("config.keybinds")
+require("config.windowrules")
+require("config.autostart")

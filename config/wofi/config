@@ -1,0 +1,12 @@
+show=drun
+prompt=ara...
+width=560
+height=480
+lines=12
+image_size=20
+columns=1
+matching=fuzzy
+insensitive=true
+location=center
+allow_images=true
+parse_search=true
