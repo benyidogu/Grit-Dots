@@ -29,8 +29,7 @@
 > - Features, UI widgets, and settings are evolving rapidly.
 > - You might encounter minor bugs or edge cases. 
 > - Contributions, feedback, and issue reports are greatly appreciated!
-
----
+> - You can report issues and things you would like to see regarding Grit here. (https://forms.gle/LzNobtKUXpaRxPzS7)
 
 ## 🌟 Overview
 
